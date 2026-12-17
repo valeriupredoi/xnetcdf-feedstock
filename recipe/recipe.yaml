@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: xnetcdf
-  version: "0.3.0"
+  version: "0.4.0"
   python_min: "3.11"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 62d77fffe7e65bf5c311c0b47858a271ca3e9b4e419e91451f7e73a96245b532
+  sha256: 1086de230e2d622ae7ab66720a0e92d31ade08430b12704369bee40320ffcaaa
 
 build:
   number: 0
@@ -30,6 +30,7 @@ requirements:
     - numpy >=2
     - dask
     - fsspec
+    - grfive >=0.1.0
     - netCDF4
     - h5py
     - scipy
